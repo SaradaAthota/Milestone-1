@@ -1,0 +1,25 @@
+AMFI Investor FAQs - General Information
+
+Q: What is a mutual fund?
+A: A mutual fund is a trust that pools money from investors and invests it in stocks, bonds, and other securities according to the fund's investment objectives.
+
+Q: What is an expense ratio?
+A: The expense ratio is the annual fee charged by the mutual fund to manage your investment. It is expressed as a percentage of the fund's average net assets and includes management fees, administrative costs, and other operating expenses.
+
+Q: What is exit load?
+A: Exit load is a fee charged when you redeem or sell your mutual fund units before a specified period. It is typically charged as a percentage of the redemption amount and varies by scheme.
+
+Q: What is ELSS lock-in period?
+A: ELSS (Equity Linked Savings Scheme) has a mandatory lock-in period of 3 years from the date of investment. You cannot redeem your investment before this period.
+
+Q: What is a riskometer?
+A: The riskometer is a visual representation of the risk level of a mutual fund scheme. It ranges from 1 (Low) to 6 (Very High) and helps investors understand the risk associated with a scheme.
+
+Q: What is a benchmark?
+A: A benchmark is a standard index against which the performance of a mutual fund scheme is measured. Common benchmarks include Nifty 50, Sensex, and various sectoral indices.
+
+Q: How to download capital gains statement?
+A: You can download your capital gains statement from your mutual fund account online, through the AMC website, or by contacting the fund house directly. The statement shows your capital gains and losses for tax purposes.
+
+Last Updated: November 2024
+

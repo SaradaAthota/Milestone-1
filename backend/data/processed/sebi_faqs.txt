@@ -1,0 +1,19 @@
+SEBI Mutual Fund FAQs - Regulatory Information
+
+Q: What is SEBI's role in mutual funds?
+A: SEBI (Securities and Exchange Board of India) regulates mutual funds in India. It ensures investor protection, sets guidelines for fund operations, and monitors compliance with regulations.
+
+Q: What are the regulations for mutual fund expense ratios?
+A: SEBI has set limits on expense ratios based on the fund's assets under management (AUM). For equity funds, the maximum expense ratio is 2.25% for the first Rs. 500 crores of AUM, with decreasing percentages for higher AUM.
+
+Q: What is the lock-in period for ELSS?
+A: SEBI mandates a minimum lock-in period of 3 years for all ELSS (Equity Linked Savings Scheme) investments. This lock-in period is from the date of investment and cannot be waived.
+
+Q: What disclosures are required from mutual funds?
+A: Mutual funds are required to disclose scheme information, portfolio holdings, expense ratios, performance data, and risk factors in factsheets, SIDs (Scheme Information Documents), and KIMs (Key Information Memorandums).
+
+Q: How are mutual fund returns calculated?
+A: Mutual fund returns are calculated using NAV (Net Asset Value) and are typically expressed as absolute returns, annualized returns, or CAGR (Compound Annual Growth Rate). Returns are calculated after deducting all expenses and loads.
+
+Last Updated: November 2024
+
